@@ -1,0 +1,32 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Результаты тестирования и покрытия
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+coverage.xml
+
+# Настройки PyCharm
+.idea/
+*.iml
+
+# Настройки VS Code
+.vscode/
+
+# Временные файлы
+*.log
+*.tmp
+*.temp
+
+# Системные файлы Windows и macOS
+Thumbs.db
+.DS_Store
