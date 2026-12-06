@@ -1,0 +1,35 @@
+# Виртуальное окружение Python
+venv/
+.venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Настройки PyCharm и VS Code
+.idea/
+.vscode/
+*.iml
+
+# Результаты Coverage
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Локальная база данных лабораторной №3
+triangles.db
+*.db-journal
+
+# Логи и временные файлы
+Logs/
+*.log
+*.tmp
+*.temp
+
+# Системные файлы
+Thumbs.db
+.DS_Store
