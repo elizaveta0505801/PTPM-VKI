@@ -13,6 +13,11 @@ class TriangleDatabase:
 
         self._create_table()
 
+    def close(self):
+        """Закрывает соединение с базой данных."""
+
+        self.connection.close()
+
     def _create_table(self) -> None:
         """Создаёт таблицу, если она ещё не существует."""
 
